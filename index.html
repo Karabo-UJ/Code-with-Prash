@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sello Karabo Matlala | Portfolio</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body class="bg-black text-white font-sans scroll-smooth">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 w-full bg-black/90 backdrop-blur border-b border-gray-800 z-50">
+    <nav class="container mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-xl font-bold tracking-wide">Sello Matlala</h1>
+      <ul class="hidden md:flex space-x-8 text-sm">
+        <li><a href="#about" class="hover:text-gray-400">About</a></li>
+        <li><a href="#skills" class="hover:text-gray-400">Skills</a></li>
+        <li><a href="#education" class="hover:text-gray-400">Education</a></li>
+        <li><a href="#contact" class="hover:text-gray-400">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="min-h-screen flex items-center justify-center text-center px-6 pt-24">
+    <div class="max-w-3xl">
+      <!-- Image Placeholder -->
+      <div class="mx-auto mb-6 w-40 h-40 rounded-full bg-gray-800 flex items-center justify-center">
+        <span class="text-gray-500">Profile Image</span>
+      </div>
+
+      <h2 class="text-4xl md:text-6xl font-bold mb-4">
+        Hello, I'm <span class="text-gray-300">Sello Karabo Matlala</span>
+      </h2>
+
+      <p class="text-lg md:text-xl text-gray-400 mb-8">
+        BCom Accounting Graduate | Precision • Integrity • Growth
+      </p>
+
+      <div class="flex flex-col md:flex-row gap-4 justify-center">
+        <a
+          href="#contact"
+          class="bg-white text-black px-8 py-3 rounded-lg font-semibold hover:bg-gray-300 transition"
+        >
+          Contact Me
+        </a>
+
+        <!-- CV Download Button -->
+        <a
+          href="cv.pdf"
+          download
+          class="border border-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-black transition"
+        >
+          <i class="fa-solid fa-download mr-2"></i>Download CV
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container mx-auto py-24 px-6">
+    <h3 class="text-3xl font-bold mb-8 text-center">About Me</h3>
+
+    <div class="max-w-4xl mx-auto bg-gray-900 rounded-2xl p-8 shadow-lg">
+      <p class="text-gray-300 leading-relaxed text-lg">
+        I am a BCom Accounting graduate from the University of Johannesburg,
+        driven by precision, integrity, and a strong passion for financial clarity.
+        I thrive in structured environments where accuracy, consistency, and ethical
+        decision-making are essential. With a proactive mindset and analytical approach,
+        I contribute effectively to team-based objectives while meeting deadlines
+        with confidence.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="bg-gray-900 py-24 px-6">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-12 text-center">Skills</h3>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+        <!-- Skill Card -->
+        <div class="skill-card">
+          <i class="fa-solid fa-file-excel text-3xl mb-4"></i>
+          <h4 class="font-semibold">Microsoft Excel</h4>
+        </div>
+
+        <div class="skill-card">
+          <i class="fa-solid fa-file-word text-3xl mb-4"></i>
+          <h4 class="font-semibold">Microsoft Word</h4>
+        </div>
+
+        <div class="skill-card">
+          <i class="fa-solid fa-chart-simple text-3xl mb-4"></i>
+          <h4 class="font-semibold">PowerPoint</h4>
+        </div>
+
+        <div class="skill-card">
+          <i class="fa-solid fa-calculator text-3xl mb-4"></i>
+          <h4 class="font-semibold">Xero Accounting</h4>
+        </div>
+
+        <div class="skill-card">
+          <i class="fa-solid fa-people-group text-3xl mb-4"></i>
+          <h4 class="font-semibold">Interpersonal Skills</h4>
+        </div>
+
+        <div class="skill-card">
+          <i class="fa-solid fa-code text-3xl mb-4"></i>
+          <h4 class="font-semibold">Programming Basics</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="container mx-auto py-24 px-6">
+    <h3 class="text-3xl font-bold mb-12 text-center">Education</h3>
+
+    <div class="space-y-8 max-w-4xl mx-auto">
+      <div class="bg-gray-900 p-6 rounded-xl border border-gray-800">
+        <h4 class="font-semibold text-lg">University of Johannesburg</h4>
+        <p class="text-gray-400">Bachelor of Commerce in Accounting (2023 – 2025)</p>
+      </div>
+
+      <div class="bg-gray-900 p-6 rounded-xl border border-gray-800">
+        <h4 class="font-semibold text-lg">Johannesburg Business School</h4>
+        <p class="text-gray-400">3-Month Programming Bootcamp (2023)</p>
+      </div>
+
+      <div class="bg-gray-900 p-6 rounded-xl border border-gray-800">
+        <h4 class="font-semibold text-lg">Ebenezer Secondary School</h4>
+        <p class="text-gray-400">National Senior Certificate (2017 – 2021)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-gray-900 py-24 px-6">
+    <div class="container mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-12">Contact Me</h3>
+
+      <div class="space-y-4 text-gray-300 text-lg">
+        <p><i class="fa-solid fa-phone mr-2"></i>072 737 2626</p>
+        <p><i class="fa-solid fa-envelope mr-2"></i>sellokarabomatlala@gmail.com</p>
+        <p><i class="fa-solid fa-location-dot mr-2"></i>Braamfontein, Johannesburg</p>
+      </div>
+
+      <a
+        href="https://www.linkedin.com/in/sello-matlala-7a6257267"
+        target="_blank"
+        class="inline-block mt-8 bg-white text-black px-8 py-3 rounded-lg font-semibold hover:bg-gray-300 transition"
+      >
+        <i class="fa-brands fa-linkedin mr-2"></i>LinkedIn Profile
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 text-center text-gray-500 border-t border-gray-800">
+    © 2026 Sello Karabo Matlala. All Rights Reserved.
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+  <!-- Tailwind component styles -->
+  <style>
+    .skill-card {
+      @apply bg-black border border-gray-800 rounded-xl p-6 text-center
+             hover:bg-gray-800 transition duration-300;
+    }
+  </style>
+
+</body>
+</html>
